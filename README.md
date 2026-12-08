@@ -112,6 +112,8 @@ Browse music without starting from a particular song or artist.
 
 - [MusicBrainz](https://musicbrainz.org/) — Open music encyclopedia. **Best for:** exploring relationships between artists, releases, recordings, and labels. **Limitations:** designed for accurate music metadata, not helping listeners decide what to hear next.
 
+- [zig~zag](https://www.zig-zag.fm/) — Browser-based map of over 3 million releases from the Discogs catalogue, placed by similarity and coloured by style; you move across it and play whatever you land on. **Best for:** drifting from a familiar style into neighbouring ones without needing a seed song or artist. **Limitations:** requires a free account; playback relies on YouTube videos, so releases without one cannot be played, and coverage follows what Discogs lists.
+
 ---
 
 ## I want to use my listening history
